@@ -8,12 +8,6 @@ mounted on the chin couples to bone/tissue vibration and partially bypasses airb
 noise. This project characterises how much articulatory information the sensor carries,
 whether that information can benefit speech enhancement, and where the limits lie.
 
-> **Double-blind review notice**
-> The conference paper in `paper/` is currently under double-blind review.
-> This repository must remain **PRIVATE** until the paper is accepted.
-> Author names, institutional affiliations, and any identifying details have been
-> omitted from all files in this repository.
-
 ## Repository map
 
 ```

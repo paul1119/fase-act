@@ -1,15 +1,10 @@
 LICENSE PLACEHOLDER
 
-The license for this repository has not yet been decided.
+License to be decided by the repository owner.
 
-Common options for academic ML research:
+Common options for a startup:
   MIT License        — permissive; anyone can use/modify/distribute
-  Apache 2.0         — permissive + patent grant
-  CC BY 4.0          — suitable if the primary output is a paper/dataset
-  GPL v3             — copyleft; derivative code must also be open-source
+  Apache 2.0         — permissive + explicit patent grant (good for commercial use)
+  Proprietary        — all rights reserved; no redistribution without permission
 
-Please ask the repository owner which license applies before using any code
-or data from this repository.
-
-This placeholder will be replaced with the full license text once the paper
-is accepted and the repository is made public.
+Replace this file with the full license text before making the repository public.

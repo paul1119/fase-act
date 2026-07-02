@@ -1,9 +1,6 @@
 # Conference Paper
 
-**Status: under double-blind review**
-
-> Author names, venue name, and institutional affiliations are redacted here
-> until the paper is accepted and the repository is made public.
+**Status: under review**
 
 ## Contents
 
